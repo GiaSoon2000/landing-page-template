@@ -307,6 +307,7 @@ export default function AdminPage() {
               <div className="grid md:grid-cols-2 gap-8">
                 <div className="space-y-4">
                   <div className="space-y-2"><Label>Company Name</Label><Input value={localConfig.companyName} onChange={(e) => setLocalConfig({...localConfig, companyName: e.target.value})} placeholder="e.g. Acme Hub" /></div>
+                  <div className="space-y-2"><Label>Footer Text</Label><Input value={localConfig.footerText} onChange={(e) => setLocalConfig({...localConfig, footerText: e.target.value})} placeholder="© 2024 Your Company. All rights reserved." /></div>
                   <ImageUploadField label="Logo Image URL" value={localConfig.companyLogoUrl} onChange={(val) => setLocalConfig({...localConfig, companyLogoUrl: val})} />
                 </div>
                 <div className="flex flex-col items-center justify-center p-6 bg-muted/20 border-2 border-dashed rounded-2xl">

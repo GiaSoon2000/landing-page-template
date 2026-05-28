@@ -141,7 +141,7 @@ function HomePageContent() {
 
       <footer className="py-12 bg-secondary/20">
         <div className="container px-4 mx-auto text-center">
-          <p className="text-muted-foreground">© 2024 {config.companyName}. All rights reserved.</p>
+          <p className="text-muted-foreground">{config.footerText || `© 2024 ${config.companyName}. All rights reserved.`}</p>
         </div>
       </footer>
     </main>
